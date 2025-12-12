@@ -1,0 +1,5 @@
+{
+  "name": "Compliance Demo App",
+  "description": "A high-fidelity simulation of an app settings and privacy flow for compliance demonstration.",
+  "requestFramePermissions": []
+}
